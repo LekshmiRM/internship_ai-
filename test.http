@@ -1,0 +1,7 @@
+POST http://127.0.0.1:8000/api/submit/
+Content-Type: application/json
+
+{
+  "question_id": 1,
+  "answer": "Python is a programming language used for AI and web development"
+}
